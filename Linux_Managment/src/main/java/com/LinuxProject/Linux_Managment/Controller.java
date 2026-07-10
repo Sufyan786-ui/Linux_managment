@@ -182,7 +182,7 @@ public ResponseEntity<List<String>> list(
     }
 }                                        
  public void print(){
-    System.out.print("Hello world mergin");
+    System.out.print("Hello world merge confilct");
 }
   
 }
