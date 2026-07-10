@@ -1,0 +1,179 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+
+}
+
+body{
+
+    background:#f4f6f8;
+
+}
+
+.navbar{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.navbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+.container{
+
+    width:90%;
+
+    margin:auto;
+
+    margin-top:30px;
+
+}
+
+.pathBox{
+
+    margin-bottom:30px;
+
+}
+
+.pathBox input{
+
+    width:100%;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    box-shadow:0px 2px 8px rgba(0,0,0,.2);
+
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+}
+
+.card input,
+.card textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-top:10px;
+
+}
+
+.card textarea{
+
+    height:120px;
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:10px;
+
+    background:#0d6efd;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:5px;
+
+}
+
+button:hover{
+
+    background:#084298;
+
+}
+
+.files{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+.files ul{
+
+    margin-top:20px;
+
+}
+
+.files li{
+
+    list-style:none;
+
+    padding:10px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+.output{
+
+    margin-top:40px;
+
+}
+
+pre{
+
+    background:#111;
+
+    color:#00ff00;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    min-height:120px;
+
+}

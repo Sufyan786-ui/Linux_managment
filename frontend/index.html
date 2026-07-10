@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linux Control Center</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="card">
+
+    <h2>File Management</h2>
+
+    <p>Create Files and Folders</p>
+
+    <a href="filemangment/filemanage.html">
+        <button>Open</button>
+    </a>
+
+</div>
+    <h1>Linux Control Center</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Username</h3>
+            <button onclick="executeCommand('uname')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Current Directory</h3>
+            <button onclick="executeCommand('directory')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Operating System</h3>
+            <button onclick="executeCommand('os')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Java Version</h3>
+            <button onclick="executeCommand('java')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>RAM Information</h3>
+            <button onclick="executeCommand('ram')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>CPU Information</h3>
+            <button onclick="executeCommand('cpu')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>Running Processes</h3>
+            <button onclick="executeCommand('process')">Execute</button>
+        </div>
+
+        <div class="card">
+            <h3>List Files</h3>
+            <button onclick="executeCommand('ls')">Execute</button>
+        </div>
+
+    </div>
+
+    <div class="output">
+
+        <h2>Output</h2>
+
+        <p><strong>Command :</strong></p>
+
+        <div id="commandName">-</div>
+
+        <p><strong>Result :</strong></p>
+
+        <pre id="result">Click any Execute button...</pre>
+
+    </div>
+<div class="card">
+
+    <h2>File Management</h2>
+
+    <p>Create Files and Folders</p>
+
+    <a href="filemangment/filemanage.html">
+        <button>Open</button>
+    </a>
+
+</div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
